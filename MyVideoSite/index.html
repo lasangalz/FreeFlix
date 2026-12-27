@@ -1,145 +1,172 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FreeFlix</title>
+
+    <title>FreeFlix | Movie Collection</title>
+    <meta name="description" content="Browse the FreeFlix movie collection.">
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<h1>FreeFlix</h1>
+    <header class="header">
+        <h1>FreeFlix</h1>
+        <p>Your movie collection</p>
+    </header>
 
-<input type="text" id="searchBar" placeholder="Search movies...">
+    <main>
 
-<div class="movies">
+        <section class="search-section">
+            <input
+                type="search"
+                id="searchBar"
+                placeholder="Search movies..."
+                aria-label="Search movies"
+                autocomplete="off"
+            >
+        </section>
 
-    <div class="video-card" data-embed="https://www.2embed.cc/embed/tt0113277">
-        <img src="posters/heat.jpg" class="poster" alt="Heat Poster">
+        <section class="movies" id="movies">
 
-        <div class="video-info">
-            <h2>Heat (1995)</h2>
-            <p>Crime • Drama</p>
-        </div>
-    </div>
+            <div class="video-card">
+                <img src="posters/heat.jpg" class="poster" alt="Heat poster">
+                <div class="video-info">
+                    <h2>Heat (1995)</h2>
+                    <p>Crime • Drama</p>
+                </div>
+            </div>
 
-    <div class="video-card" data-embed="https://www.2embed.cc/embed/tt0086250">
-        <img src="posters/scarface.jpg" class="poster" alt="Scarface Poster">
+            <div class="video-card">
+                <img src="posters/scarface.jpg" class="poster" alt="Scarface poster">
+                <div class="video-info">
+                    <h2>Scarface (1983)</h2>
+                    <p>Crime • Drama</p>
+                </div>
+            </div>
 
-        <div class="video-info">
-            <h2>Scarface (1983)</h2>
-            <p>Crime • Drama</p>
-        </div>
-    </div>
+            <div class="video-card">
+                <img src="posters/eyeswideshut.jpg" class="poster" alt="Eyes Wide Shut poster">
+                <div class="video-info">
+                    <h2>Eyes Wide Shut (1999)</h2>
+                    <p>Drama • Mystery</p>
+                </div>
+            </div>
 
-   <div class="video-card" data-embed="https://www.2embed.cc/embed/tt0120663">
-    <img src="posters/eyeswideshut.jpg" class="poster" alt="Eyes Wide Shut Poster">
+            <div class="video-card">
+                <img src="posters/blackphone2.jpg" class="poster" alt="Black Phone 2 poster">
+                <div class="video-info">
+                    <h2>Black Phone 2 (2025)</h2>
+                    <p>Horror • Thriller</p>
+                </div>
+            </div>
 
-    <div class="video-info">
-        <h2>Eyes Wide Shut (1999)</h2>
-        <p>Drama • Mystery</p>
-    </div>
-</div>
+            <div class="video-card">
+                <img src="posters/sinister.jpg" class="poster" alt="Sinister poster">
+                <div class="video-info">
+                    <h2>Sinister (2012)</h2>
+                    <p>Horror • Mystery • Thriller</p>
+                </div>
+            </div>
 
-    <div class="video-card" data-embed="https://www.2embed.cc/embed/tt29644189">
-        <img src="posters/blackphone2.jpg" class="poster" alt="Black Phone 2 Poster">
+            <div class="video-card">
+                <img src="posters/casino.jpg" class="poster" alt="Casino poster">
+                <div class="video-info">
+                    <h2>Casino (1995)</h2>
+                    <p>Crime • Drama • 2h 58m</p>
+                </div>
+            </div>
 
-        <div class="video-info">
-            <h2>Black Phone 2 (2025)</h2>
-            <p>Horror • Thriller</p>
-        </div>
-    </div>
+            <div class="video-card">
+                <img src="posters/godfather.jpg" class="poster" alt="The Godfather poster">
+                <div class="video-info">
+                    <h2>The Godfather (1972)</h2>
+                    <p>Crime • Drama • 2h 55m</p>
+                </div>
+            </div>
 
-    <div class="video-card" data-embed="https://www.2embed.cc/embed/tt1922777">
-        <img src="posters/sinister.jpg" class="poster" alt="Sinister Poster">
+            <div class="video-card">
+                <img src="posters/theshining.jpg" class="poster" alt="The Shining poster">
+                <div class="video-info">
+                    <h2>The Shining (1980)</h2>
+                    <p>Horror • Drama • 2h 26m</p>
+                </div>
+            </div>
 
-        <div class="video-info">
-            <h2>Sinister (2012)</h2>
-            <p>Horror • Mystery • Thriller</p>
-        </div>
-    </div>
+            <div class="video-card">
+                <img src="posters/pulpfiction.jpg" class="poster" alt="Pulp Fiction poster">
+                <div class="video-info">
+                    <h2>Pulp Fiction (1994)</h2>
+                    <p>Crime • Drama • 2h 34m</p>
+                </div>
+            </div>
 
-    <div class="video-card" data-embed="https://www.2embed.cc/embed/tt0112641">
-    <img src="posters/casino.jpg" class="poster" alt="Casino Poster">
+            <div class="video-card">
+                <img src="posters/usualsuspects.jpg" class="poster" alt="The Usual Suspects poster">
+                <div class="video-info">
+                    <h2>The Usual Suspects (1995)</h2>
+                    <p>Crime • Mystery • Thriller • 1h 46m</p>
+                </div>
+            </div>
 
-    <div class="video-info">
-        <h2>Casino (1995)</h2>
-        <p>Crime • Drama • 2h 58m</p>
-    </div>
-</div>
+            <div class="video-card">
+                <img src="posters/reservoirdogs.jpg" class="poster" alt="Reservoir Dogs poster">
+                <div class="video-info">
+                    <h2>Reservoir Dogs (1992)</h2>
+                    <p>Crime • Thriller</p>
+                </div>
+            </div>
 
-<div class="video-card" data-embed="https://www.2embed.cc/embed/tt0068646">
-    <img src="posters/godfather.jpg" class="poster" alt="The Godfather Poster">
+            <div class="video-card">
+                <img src="posters/goodfellas.jpg" class="poster" alt="Goodfellas poster">
+                <div class="video-info">
+                    <h2>Goodfellas (1990)</h2>
+                    <p>Crime • Drama • 2h 25m</p>
+                </div>
+            </div>
 
-    <div class="video-info">
-        <h2>The Godfather (1972)</h2>
-        <p>Crime • Drama • 2h 55m</p>
-    </div>
-</div>
+        </section>
 
-<div class="video-card" data-embed="https://www.2embed.cc/embed/tt0081505">
-    <img src="posters/theshining.jpg" class="poster" alt="The Shining Poster">
+        <p id="noResults" hidden>No movies found.</p>
 
-    <div class="video-info">
-        <h2>The Shining (1980)</h2>
-        <p>Horror • Drama • 2h 26m</p>
-    </div>
-</div>
+        <section id="playerContainer" hidden>
 
+            <div class="player-header">
+                <h2 id="nowPlaying">Now Playing</h2>
 
-<div class="video-card" data-embed="https://www.2embed.cc/embed/tt0110912">
-    <img src="posters/pulpfiction.jpg" class="poster" alt="Pulp Fiction Poster">
+                <button
+                    type="button"
+                    id="closePlayer"
+                    aria-label="Close video player"
+                >
+                    ✕ Close
+                </button>
+            </div>
 
-    <div class="video-info">
-        <h2>Pulp Fiction (1994)</h2>
-        <p>Crime • Drama • 2h 34m</p>
-    </div>
-</div>
+            <div class="player-wrapper">
+                <video
+                    id="moviePlayer"
+                    controls
+                    playsinline
+                    preload="none"
+                >
+                    Your browser does not support video playback.
+                </video>
+            </div>
 
-<div class="video-card" data-embed="https://www.2embed.cc/embed/tt0114814">
-    <img src="posters/usualsuspects.jpg" class="poster" alt="The Usual Suspects Poster">
+        </section>
 
-    <div class="video-info">
-        <h2>The Usual Suspects (1995)</h2>
-        <p>Crime • Mystery • Thriller • 1h 46m</p>
-    </div>
-</div>
+    </main>
 
-<div class="video-card" data-embed="https://www.2embedstream.xyz/embed/movie/tt0105236">
-    <img src="posters/reservoirdogs.jpg" class="poster" alt="Reservoir Dogs Poster">
+    <footer>
+        <p>FreeFlix &copy; 2026</p>
+    </footer>
 
-    <div class="video-info">
-        <h2>Reservoir Dogs (1992)</h2>
-        <p>Crime • Thriller</p>
-    </div>
-</div>
-
-    <div class="video-card" data-embed="https://www.2embed.cc/embed/tt0099685">
-        <img src="posters/goodfellas.jpg" class="poster" alt="Goodfellas Poster">
-
-        <div class="video-info">
-            <h2>Goodfellas (1990)</h2>
-            <p>Crime • Drama • 2h 25m</p>
-        </div>
-    </div>
-
-</div>
-
-<div id="playerContainer" style="display:none; margin-top:40px;">
-    <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
-        <iframe
-            id="movieFrame"
-            src=""
-            style="position:absolute;top:0;left:0;width:100%;height:100%;border:none;"
-            allowfullscreen>
-        </iframe>
-    </div>
-</div>
-
-<div id="spinner" class="spinner"></div>
-
-<script src="script.js"></script>
+    <script src="script.js"></script>
 
 </body>
 </html>
+```
